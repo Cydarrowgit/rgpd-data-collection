@@ -38,4 +38,4 @@ Analyser les données du CRM, formuler des recommandations RGPD, anonymiser les 
 - Rédaction d’un rapport documentant toutes les étapes de conformité et d’anonymisation  
 
 ## Résultat
-Des données CRM conformes au RGPD, entièrement anonymisées et exploitables par les équipes métiers, accompagnées de recommandations et d’une documentation claire permettant à l’entreprise de démontrer sa conformité et de demander la levée de la sanction CNIL.
+Des données CRM conformes au RGPD, entièrement anonymisées et exploitables par les équipes métiers, accompagnées de recommandations et d’une documentation détaillée permettant à l’entreprise de démontrer sa conformité et de demander la levée de la sanction CNIL.
